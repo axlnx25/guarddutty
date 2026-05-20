@@ -1,0 +1,71 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-display: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SF Mono", monospace;
+
+  --color-navy-deep: #142850;
+  --color-navy-base: #1f3a6e;
+  --color-navy-mid: #2a4f8c;
+  --color-navy-light: #3d6bb5;
+  --color-navy-pale: #ebf0fa;
+  --color-navy-mist: #f4f7fd;
+
+  --color-gold: #c4922a;
+  --color-gold-pale: #fdf5e0;
+
+  --color-jade: #1a7a5e;
+  --color-jade-light: #22a07c;
+  --color-jade-pale: #e8f7f2;
+
+  --color-rust: #b84034;
+  --color-rust-pale: #fcf0ef;
+
+  --color-slate: #718096;
+  --color-slate-pale: #f7f8fa;
+
+  --color-superadmin: #3c3489;
+  --color-superadmin-deep: #2d2570;
+  --color-superadmin-pale: #eeedfe;
+
+  --color-fog: #e2e8f0;
+  --color-ink: #1a202c;
+
+  --radius-lg: 0.5rem;
+  --radius-2xl: 0.875rem;
+  --radius-3xl: 1.25rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--color-navy-base);
+  --color-primary-foreground: #ffffff;
+  --color-border: var(--color-fog);
+  --color-ring: var(--color-navy-light);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: var(--color-ink);
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-display);
+    background: var(--color-navy-mist);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  * {
+    border-color: var(--color-fog);
+  }
+}
+
+/* Load DM Sans + DM Mono */
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap");
